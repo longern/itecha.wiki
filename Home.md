@@ -6,22 +6,17 @@
 pip3 install dist/itecha-0.1.0-py3-none-any.whl
 ```
 
-设置环境变量
-```
-export DJANGO_SETTINGS_MODULE=itecha.settings
-```
-
 初始化数据库
 ```
-django-admin migrate
+python3 -m itecha migrate
 ```
 
 创建管理员账号
 ```
-django-admin createsuperuser
+python3 -m itecha createsuperuser
 ```
 
 运行服务器
 ```
-django-admin runserver 0.0.0.0:17362
+python3 -m itecha runserver 0.0.0.0:17362
 ```
