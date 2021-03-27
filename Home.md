@@ -3,7 +3,7 @@
 ## 安装说明
 使用 pip3 安装 wheel 包
 ```
-pip3 install dist/itecha-0.1.0-py3-none-any.whl
+pip3 install itecha-0.1.0-py3-none-any.whl
 ```
 
 初始化数据库
