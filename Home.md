@@ -1,6 +1,8 @@
 # itecha
 
 ## 安装说明
+下载 wheel 包：https://py.longern.com/itecha-0.1.0-py3-none-any.whl
+
 使用 pip3 安装 wheel 包
 ```
 pip3 install itecha-0.1.0-py3-none-any.whl
