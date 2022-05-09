@@ -3,18 +3,19 @@
 
 ## 代码模板
 ```py
-def numberToBase(n, k):
-    # 将正整数n转换为对应的k进制字符串表示，
-    # 其中k不大于36，超过10进制的用大写字母表示
-    res = ""
-    while n != 0:
-        t = n % k
-        ____1____
-        if t < 10:
-            res = str(t) + res
-        else:
-            ____2____
-    return res
+n = int(input())  # 输入一个正整数n
+k = int(input())  # 输入转换的进制k，不大于36
+# 将正整数n转换为对应的k进制字符串表示
+# 超过10进制的用大写字母表示
+res = ""
+while n != 0:
+    t = n % k
+    ____1____
+    if t < 10:
+        res = str(t) + res
+    else:
+        ____2____
+return res
 ```
 
 ## 样例输入
