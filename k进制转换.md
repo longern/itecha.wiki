@@ -10,11 +10,11 @@ k = int(input())  # 输入转换的进制k，不大于36
 res = ""
 while n != 0:
     t = n % k
-    ____1____
+    ___1___
     if t < 10:
         res = str(t) + res
     else:
-        ____2____
+        ___2___
 return res
 ```
 
